@@ -38,28 +38,5 @@ class Config:
     @classmethod
     def print_config(cls):
         """Print current configuration (without sensitive data)"""
-        print("=== Current Configuration ===")
-        print(f"Azure OpenAI Endpoint: {cls.AZURE_OPENAI_ENDPOINT}")
-        print(f"Azure OpenAI Deployment: {cls.AZURE_OPENAI_DEPLOYMENT}")
-        print(f"OpenAI API Version: {cls.OPENAI_API_VERSION}")
-        print(f"OpenAI Model: {cls.OPENAI_MODEL}")
-        print(f"OpenAI Max Tokens: {cls.OPENAI_MAX_TOKENS}")
-        print(f"OpenAI Temperature: {cls.OPENAI_TEMPERATURE}")
-        print(f"Max Verification Agents: {cls.MAX_VERIFICATION_AGENTS}")
-        print(f"Domain Confidence Threshold: {cls.DOMAIN_CONFIDENCE_THRESHOLD}")
-        print(f"Complexity Confidence Threshold: {cls.COMPLEXITY_CONFIDENCE_THRESHOLD}")
-        print(f"MCP Server Timeout: {cls.MCP_SERVER_TIMEOUT}")
-        print(f"Log Level: {cls.LOG_LEVEL}")
-        print(f"Debug Mode: {cls.DEBUG_MODE}")
-        print(f"Cache Enabled: {cls.CACHE_ENABLED}")
-        
-        if cls.AZURE_OPENAI_API_KEY:
-            print(f"Azure OpenAI Integration: Enabled")
-            print(f"Azure API Key Length: {len(cls.AZURE_OPENAI_API_KEY)} characters")
-        elif cls.OPENAI_API_KEY:
-            print(f"OpenAI Integration: Enabled")
-            print(f"OpenAI API Key Length: {len(cls.OPENAI_API_KEY)} characters")
-        else:
-            print(f"LLM Integration: Disabled")
 
 config = Config()
